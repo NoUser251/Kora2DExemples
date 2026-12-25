@@ -1,0 +1,18 @@
+{
+  "name": "Dungeon Infinita",
+  "x": 0.0,
+  "y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Script": {
+      "file": "scripts/jogo.py"
+    }
+  },
+  "visible": true,
+  "modulate": "#ffffff",
+  "opacity": 1.0,
+  "z_index": 0,
+  "children": []
+}
