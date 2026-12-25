@@ -1,0 +1,245 @@
+{
+ "heroi_parado": {
+  "w": 100,
+  "h": 51,
+  "n": 10,
+  "fps": 10,
+  "loop": true
+ },
+ "heroi_correr": {
+  "w": 100,
+  "h": 51,
+  "n": 10,
+  "fps": 16,
+  "loop": true
+ },
+ "heroi_pular": {
+  "w": 100,
+  "h": 51,
+  "n": 6,
+  "fps": 16,
+  "loop": false
+ },
+ "heroi_cair": {
+  "w": 100,
+  "h": 51,
+  "n": 4,
+  "fps": 10,
+  "loop": false
+ },
+ "heroi_atacar": {
+  "w": 100,
+  "h": 51,
+  "n": 3,
+  "fps": 14,
+  "loop": false
+ },
+ "slime_andar": {
+  "w": 72,
+  "h": 19,
+  "n": 6,
+  "fps": 8,
+  "loop": true
+ },
+ "slime_morrer": {
+  "w": 72,
+  "h": 19,
+  "n": 11,
+  "fps": 18,
+  "loop": false
+ },
+ "rato_andar": {
+  "w": 64,
+  "h": 20,
+  "n": 8,
+  "fps": 12,
+  "loop": true
+ },
+ "rato_morrer": {
+  "w": 64,
+  "h": 20,
+  "n": 6,
+  "fps": 14,
+  "loop": false
+ },
+ "morcego_andar": {
+  "w": 77,
+  "h": 55,
+  "n": 11,
+  "fps": 14,
+  "loop": true
+ },
+ "morcego_morrer": {
+  "w": 77,
+  "h": 55,
+  "n": 4,
+  "fps": 10,
+  "loop": false
+ },
+ "mimico_fechado": {
+  "w": 68,
+  "h": 34,
+  "n": 1,
+  "fps": 1,
+  "loop": true
+ },
+ "mimico_acordar": {
+  "w": 68,
+  "h": 34,
+  "n": 7,
+  "fps": 10,
+  "loop": false
+ },
+ "mimico_andar": {
+  "w": 68,
+  "h": 34,
+  "n": 6,
+  "fps": 10,
+  "loop": true
+ },
+ "mimico_morrer": {
+  "w": 68,
+  "h": 34,
+  "n": 6,
+  "fps": 12,
+  "loop": false
+ },
+ "demonio_andar": {
+  "w": 79,
+  "h": 71,
+  "n": 4,
+  "fps": 8,
+  "loop": true
+ },
+ "demonio_atacar": {
+  "w": 79,
+  "h": 71,
+  "n": 8,
+  "fps": 12,
+  "loop": false
+ },
+ "demonio_morrer": {
+  "w": 79,
+  "h": 71,
+  "n": 7,
+  "fps": 14,
+  "loop": false
+ },
+ "arvore1": {
+  "w": 120,
+  "h": 138
+ },
+ "arvore2": {
+  "w": 153,
+  "h": 162
+ },
+ "arbusto1": {
+  "w": 57,
+  "h": 29
+ },
+ "arbusto2": {
+  "w": 89,
+  "h": 36
+ },
+ "grama": {
+  "w": 17,
+  "h": 10
+ },
+ "girassol": {
+  "w": 22,
+  "h": 58
+ },
+ "caixa": {
+  "w": 45,
+  "h": 45
+ },
+ "barril": {
+  "w": 27,
+  "h": 35
+ },
+ "placa": {
+  "w": 27,
+  "h": 41
+ },
+ "pedra": {
+  "w": 33,
+  "h": 19
+ },
+ "cerca": {
+  "w": 68,
+  "h": 33
+ },
+ "espinho": {
+  "w": 33,
+  "h": 11
+ },
+ "abobora": {
+  "w": 31,
+  "h": 31
+ },
+ "bandeira": {
+  "w": 31,
+  "h": 60
+ },
+ "bau": {
+  "w": 64,
+  "h": 39,
+  "n": 7
+ },
+ "coracao": {
+  "w": 13,
+  "h": 10
+ },
+ "coracao_vazio": {
+  "w": 13,
+  "h": 10
+ },
+ "moeda": {
+  "w": 11,
+  "h": 12
+ },
+ "energia": {
+  "w": 12,
+  "h": 14
+ },
+ "energia_vazia": {
+  "w": 12,
+  "h": 14
+ },
+ "botao": {
+  "w": 62,
+  "h": 14
+ },
+ "botao_sel": {
+  "w": 62,
+  "h": 14
+ },
+ "livro": {
+  "w": 224,
+  "h": 160
+ },
+ "popup": {
+  "w": 62,
+  "h": 30
+ },
+ "barra": {
+  "w": 62,
+  "h": 4
+ },
+ "estrela": {
+  "w": 12,
+  "h": 11
+ },
+ "montanhas": {
+  "w": 1280,
+  "h": 547
+ },
+ "nuvens": {
+  "w": 1280,
+  "h": 563
+ },
+ "nuvens_frente": {
+  "w": 1280,
+  "h": 170
+ }
+}
