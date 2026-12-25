@@ -1,0 +1,102 @@
+{
+  "name": "Roguelike",
+  "x": 0,
+  "y": 0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {},
+  "children": [
+    {
+      "name": "Camera",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Camera": {
+          "zoom": 1.0,
+          "smooth": 8.0,
+          "look": 0.0
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Titulo",
+      "x": 0,
+      "y": -150,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "MASMORRA SEM FIM",
+          "size": 54,
+          "color": "#ffd166",
+          "screen": true
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Ajuda",
+      "x": 0,
+      "y": -60,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "WASD/setas: andar \u00b7 Espa\u00e7o: atirar \u00b7 Shift: esquiva",
+          "size": 22,
+          "color": "#ffffff",
+          "screen": true
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Jogar",
+      "x": 0,
+      "y": 50,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Button": {
+          "text": "Jogar (Enter)",
+          "width": 260,
+          "height": 52,
+          "screen": true
+        },
+        "Script": {
+          "file": "scripts/menu.py"
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Brasas",
+      "x": 0,
+      "y": 330,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Particles": {
+          "color": "#ff8844",
+          "rate": 25.0,
+          "speed": 160.0,
+          "life": 3.0,
+          "size": 4.0,
+          "gravity": -60.0,
+          "style": "circle",
+          "glow": true
+        }
+      },
+      "children": []
+    }
+  ]
+}

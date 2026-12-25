@@ -1,0 +1,107 @@
+{
+  "name": "Upgrade",
+  "x": 0,
+  "y": 0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {},
+  "children": [
+    {
+      "name": "Camera",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Camera": {
+          "zoom": 1.0,
+          "smooth": 8.0,
+          "look": 0.0
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Titulo",
+      "x": 0,
+      "y": -190,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "Escolha um upgrade",
+          "size": 40,
+          "color": "#ffd166",
+          "screen": true
+        },
+        "Script": {
+          "file": "scripts/upgrade.py"
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Op0",
+      "x": 0,
+      "y": -70,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Button": {
+          "text": "",
+          "width": 460,
+          "height": 52,
+          "screen": true
+        },
+        "Script": {
+          "file": "scripts/upgrade.py"
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Op1",
+      "x": 0,
+      "y": 10,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Button": {
+          "text": "",
+          "width": 460,
+          "height": 52,
+          "screen": true
+        },
+        "Script": {
+          "file": "scripts/upgrade.py"
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Op2",
+      "x": 0,
+      "y": 90,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Button": {
+          "text": "",
+          "width": 460,
+          "height": 52,
+          "screen": true
+        },
+        "Script": {
+          "file": "scripts/upgrade.py"
+        }
+      },
+      "children": []
+    }
+  ]
+}

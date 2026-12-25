@@ -1,0 +1,139 @@
+{
+  "name": "Jogo",
+  "x": 0,
+  "y": 0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {},
+  "children": [
+    {
+      "name": "Camera",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Camera": {
+          "zoom": 1.0,
+          "smooth": 8.0,
+          "look": 0.0
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Controle",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Script": {
+          "file": "scripts/controle.py"
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Player",
+      "x": 0,
+      "y": 30,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Sprite": {
+          "shape": "rect",
+          "width": 34,
+          "height": 34,
+          "color": "#4cc9f0",
+          "image": ""
+        },
+        "BoxCollider": {
+          "width": 34,
+          "height": 34,
+          "trigger": false
+        },
+        "Rigidbody": {
+          "vx": 0.0,
+          "vy": 0.0,
+          "gravity": 0.0
+        },
+        "Script": {
+          "file": "scripts/player.py"
+        }
+      },
+      "children": [
+        {
+          "name": "Rastro",
+          "x": 0,
+          "y": 0,
+          "rotation": 0.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "components": {
+            "Trail": {
+              "color": "#4cc9f0",
+              "time": 0.2
+            }
+          },
+          "children": []
+        },
+        {
+          "name": "Dano",
+          "x": 0,
+          "y": 0,
+          "rotation": 0.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "components": {
+            "Burst": {
+              "color": "#ff4d6d",
+              "count": 16.0,
+              "speed": 220.0,
+              "life": 0.6,
+              "size": 7.0,
+              "gravity": 500.0,
+              "style": "spark",
+              "glow": true,
+              "when": "manual",
+              "every": 0.0
+            },
+            "Shake": {
+              "power": 12.0,
+              "when": "manual",
+              "every": 0.0
+            },
+            "Flash": {
+              "color": "#ff4d6d",
+              "time": 0.15,
+              "when": "manual",
+              "every": 0.0
+            }
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "HUD",
+      "x": 0,
+      "y": -290,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 24,
+          "color": "#ffffff",
+          "screen": true
+        }
+      },
+      "children": []
+    }
+  ]
+}

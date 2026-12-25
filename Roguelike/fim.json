@@ -1,0 +1,84 @@
+{
+  "name": "Fim",
+  "x": 0,
+  "y": 0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {},
+  "children": [
+    {
+      "name": "Camera",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Camera": {
+          "zoom": 1.0,
+          "smooth": 8.0,
+          "look": 0.0
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Titulo",
+      "x": 0,
+      "y": -120,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "VOCÊ MORREU",
+          "size": 54,
+          "color": "#ff4d6d",
+          "screen": true
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Resumo",
+      "x": 0,
+      "y": -30,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 26,
+          "color": "#ffffff",
+          "screen": true
+        },
+        "Script": {
+          "file": "scripts/fim.py"
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Menu",
+      "x": 0,
+      "y": 70,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Button": {
+          "text": "Menu (Enter)",
+          "width": 260,
+          "height": 52,
+          "screen": true
+        },
+        "Script": {
+          "file": "scripts/fim.py"
+        }
+      },
+      "children": []
+    }
+  ]
+}

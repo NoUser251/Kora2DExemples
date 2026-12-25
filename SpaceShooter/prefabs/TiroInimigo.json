@@ -1,0 +1,41 @@
+{
+  "name": "TiroInimigo",
+  "x": 0.0,
+  "y": 0.0,
+  "rotation": 180,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Sprite": {
+      "shape": "rect",
+      "width": 36,
+      "height": 36,
+      "color": "#ffffff",
+      "image": "imagens/missil_inimigo.png",
+      "repeat": 0.0
+    },
+    "BoxCollider": {
+      "shape": "circle",
+      "width": 14,
+      "height": 14,
+      "trigger": true,
+      "one_way": false,
+      "layer": "",
+      "ignore": ""
+    },
+    "Rigidbody": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "gravity": 0.0
+    },
+    "Script": {
+      "file": "scripts/tiro.py"
+    }
+  },
+  "visible": true,
+  "modulate": "#ffffff",
+  "opacity": 1.0,
+  "z_index": 0,
+  "groups": "tiro_inimigo",
+  "children": []
+}

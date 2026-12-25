@@ -1,0 +1,41 @@
+{
+  "name": "Vida",
+  "x": 0.0,
+  "y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Sprite": {
+      "shape": "rect",
+      "width": 76,
+      "height": 76,
+      "color": "#ffffff",
+      "image": "imagens/item_vida.png",
+      "repeat": 0.0
+    },
+    "BoxCollider": {
+      "shape": "circle",
+      "width": 56,
+      "height": 56,
+      "trigger": true,
+      "one_way": false,
+      "layer": "",
+      "ignore": ""
+    },
+    "Rigidbody": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "gravity": 0.0
+    },
+    "Script": {
+      "file": "scripts/item.py"
+    }
+  },
+  "visible": true,
+  "modulate": "#ffffff",
+  "opacity": 1.0,
+  "z_index": 0,
+  "groups": "item",
+  "children": []
+}

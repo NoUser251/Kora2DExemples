@@ -1,0 +1,52 @@
+{
+  "name": "Chefe",
+  "x": 0.0,
+  "y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Sprite": {
+      "shape": "rect",
+      "width": 230,
+      "height": 230,
+      "color": "#ffffff",
+      "image": "imagens/chefe_a.png",
+      "repeat": 0.0
+    },
+    "BoxCollider": {
+      "shape": "circle",
+      "width": 170,
+      "height": 170,
+      "trigger": true,
+      "one_way": false,
+      "layer": "",
+      "ignore": ""
+    },
+    "Rigidbody": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "gravity": 0.0
+    },
+    "Script": {
+      "file": "scripts/inimigo.py"
+    },
+    "Animation": {
+      "frames": "imagens/chefe_a.png,imagens/chefe_b.png",
+      "fps": 4.0,
+      "columns": 1.0,
+      "rows": 1.0
+    },
+    "Squash": {
+      "amount": 0.06,
+      "when": "manual",
+      "every": 0.0
+    }
+  },
+  "visible": true,
+  "modulate": "#ffffff",
+  "opacity": 1.0,
+  "z_index": 0,
+  "groups": "inimigo",
+  "children": []
+}

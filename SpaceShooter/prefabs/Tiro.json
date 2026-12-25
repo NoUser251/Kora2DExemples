@@ -1,0 +1,51 @@
+{
+  "name": "Tiro",
+  "x": 0.0,
+  "y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Sprite": {
+      "shape": "rect",
+      "width": 42,
+      "height": 42,
+      "color": "#ffffff",
+      "image": "imagens/missil.png",
+      "repeat": 0.0
+    },
+    "BoxCollider": {
+      "shape": "circle",
+      "width": 16,
+      "height": 16,
+      "trigger": true,
+      "one_way": false,
+      "layer": "",
+      "ignore": ""
+    },
+    "Rigidbody": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "gravity": 0.0
+    },
+    "Script": {
+      "file": "scripts/tiro.py"
+    },
+    "Particles": {
+      "color": "#6ef2d6",
+      "rate": 30.0,
+      "speed": 12.0,
+      "life": 0.16,
+      "size": 5.0,
+      "gravity": 300.0,
+      "style": "circle",
+      "glow": true
+    }
+  },
+  "visible": true,
+  "modulate": "#ffffff",
+  "opacity": 1.0,
+  "z_index": 0,
+  "groups": "tiro",
+  "children": []
+}

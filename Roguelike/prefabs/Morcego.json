@@ -1,0 +1,88 @@
+{
+  "name": "Morcego",
+  "x": 0,
+  "y": 0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Sprite": {
+      "shape": "rect",
+      "width": 22,
+      "height": 22,
+      "color": "#c77dff",
+      "image": ""
+    },
+    "BoxCollider": {
+      "width": 22,
+      "height": 22,
+      "trigger": false
+    },
+    "Rigidbody": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "gravity": 0.0
+    },
+    "Squash": {
+      "amount": 0.3,
+      "when": "manual",
+      "every": 0.0
+    },
+    "Script": {
+      "file": "scripts/inimigo.py"
+    }
+  },
+  "children": [
+    {
+      "name": "Surgir",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Ring": {
+          "color": "#c77dff",
+          "radius": 50.0,
+          "time": 0.35,
+          "when": "inicio",
+          "every": 0.0
+        }
+      },
+      "children": []
+    },
+    {
+      "name": "Morte",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Burst": {
+          "color": "#c77dff",
+          "count": 22.0,
+          "speed": 220.0,
+          "life": 0.6,
+          "size": 7.0,
+          "gravity": 500.0,
+          "style": "spark",
+          "glow": true,
+          "when": "manual",
+          "every": 0.0
+        },
+        "Shake": {
+          "power": 5.0,
+          "when": "manual",
+          "every": 0.0
+        },
+        "Hitstop": {
+          "time": 0.04,
+          "when": "manual",
+          "every": 0.0
+        }
+      },
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+shader objeto
+
+// clarão de quem levou tiro
+pixel:
+    saida.rgb = vec3(1.0, 1.0, 1.0) * saida.a

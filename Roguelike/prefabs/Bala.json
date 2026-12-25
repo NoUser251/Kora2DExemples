@@ -1,0 +1,47 @@
+{
+  "name": "Bala",
+  "x": 0,
+  "y": 0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Sprite": {
+      "shape": "circle",
+      "width": 12,
+      "height": 12,
+      "color": "#fff3b0",
+      "image": ""
+    },
+    "BoxCollider": {
+      "width": 12,
+      "height": 12,
+      "trigger": true
+    },
+    "Rigidbody": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "gravity": 0.0
+    },
+    "Script": {
+      "file": "scripts/bala.py"
+    }
+  },
+  "children": [
+    {
+      "name": "Luz",
+      "x": 0,
+      "y": 0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Trail": {
+          "color": "#fff3b0",
+          "time": 0.1
+        }
+      },
+      "children": []
+    }
+  ]
+}

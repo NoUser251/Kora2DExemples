@@ -1,0 +1,345 @@
+{
+  "name": "Jogo",
+  "x": 0.0,
+  "y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {},
+  "visible": true,
+  "modulate": "#ffffff",
+  "opacity": 1.0,
+  "z_index": 0,
+  "children": [
+    {
+      "name": "Camera",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Camera": {
+          "zoom": 1.0,
+          "smooth": 8.0,
+          "look": 0.0,
+          "min_x": 0.0,
+          "max_x": 0.0,
+          "min_y": 0.0,
+          "max_y": 0.0
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 0,
+      "children": []
+    },
+    {
+      "name": "Controle",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Script": {
+          "file": "scripts/jogo.py"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 0,
+      "children": []
+    },
+    {
+      "name": "Player",
+      "x": 0,
+      "y": 220,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Sprite": {
+          "shape": "rect",
+          "width": 76,
+          "height": 76,
+          "color": "#ffffff",
+          "image": "imagens/nave.png",
+          "repeat": 0.0
+        },
+        "BoxCollider": {
+          "shape": "circle",
+          "width": 34,
+          "height": 34,
+          "trigger": true,
+          "one_way": false,
+          "layer": "",
+          "ignore": ""
+        },
+        "Rigidbody": {
+          "vx": 0.0,
+          "vy": 0.0,
+          "gravity": 0.0
+        },
+        "Script": {
+          "file": "scripts/player.py"
+        },
+        "Squash": {
+          "amount": 0.12,
+          "when": "manual",
+          "every": 0.0
+        },
+        "Trail": {
+          "color": "#4cc9f0",
+          "time": 0.15
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 0,
+      "groups": "player",
+      "children": [
+        {
+          "name": "Propulsor",
+          "x": 0,
+          "y": 34,
+          "rotation": 0.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "components": {
+            "Particles": {
+              "color": "#ff9f1c",
+              "rate": 45.0,
+              "speed": 40.0,
+              "life": 0.25,
+              "size": 6.0,
+              "gravity": 500.0,
+              "style": "circle",
+              "glow": true
+            }
+          },
+          "visible": true,
+          "modulate": "#ffffff",
+          "opacity": 1.0,
+          "z_index": -1,
+          "children": []
+        },
+        {
+          "name": "Bolha",
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "components": {
+            "Sprite": {
+              "shape": "circle",
+              "width": 96,
+              "height": 96,
+              "color": "#4cc9f0",
+              "image": "",
+              "repeat": 0.0
+            }
+          },
+          "visible": false,
+          "modulate": "#ffffff",
+          "opacity": 0.3,
+          "z_index": 1,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Pontos",
+      "x": -380,
+      "y": -295,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 26.400000000000002,
+          "color": "#ffffff",
+          "font": "fontes/BoldPixels.ttf",
+          "screen": true,
+          "outline": 3.0,
+          "outline_color": "#000000"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 10,
+      "children": []
+    },
+    {
+      "name": "Onda",
+      "x": 0,
+      "y": -295,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 26.400000000000002,
+          "color": "#ffffff",
+          "font": "fontes/BoldPixels.ttf",
+          "screen": true,
+          "outline": 3.0,
+          "outline_color": "#000000"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 10,
+      "children": []
+    },
+    {
+      "name": "Vidas",
+      "x": 380,
+      "y": -295,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 26.400000000000002,
+          "color": "#ff6b6b",
+          "font": "fontes/BoldPixels.ttf",
+          "screen": true,
+          "outline": 3.0,
+          "outline_color": "#000000"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 10,
+      "children": []
+    },
+    {
+      "name": "Chefao",
+      "x": 0,
+      "y": -262,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 22.0,
+          "color": "#ffd166",
+          "font": "fontes/BoldPixels.ttf",
+          "screen": true,
+          "outline": 3.0,
+          "outline_color": "#000000"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 10,
+      "children": []
+    },
+    {
+      "name": "Aviso",
+      "x": 0,
+      "y": -40,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 44,
+          "color": "#ffd166",
+          "font": "fontes/BoldPixels.ttf",
+          "screen": true,
+          "outline": 3.0,
+          "outline_color": "#000000"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 10,
+      "children": []
+    },
+    {
+      "name": "Combo",
+      "x": -380,
+      "y": -255,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 28.6,
+          "color": "#80ed99",
+          "font": "fontes/BoldPixels.ttf",
+          "screen": true,
+          "outline": 3.0,
+          "outline_color": "#000000"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 10,
+      "children": []
+    },
+    {
+      "name": "Bombas",
+      "x": -400,
+      "y": 295,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Label": {
+          "text": "",
+          "size": 24.200000000000003,
+          "color": "#ffd166",
+          "font": "fontes/BoldPixels.ttf",
+          "screen": true,
+          "outline": 3.0,
+          "outline_color": "#000000"
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 10,
+      "children": []
+    },
+    {
+      "name": "Tela",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0.0,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "components": {
+        "Shader": {
+          "preset": "aberracao",
+          "file": "",
+          "strength": 1.0,
+          "params": {}
+        }
+      },
+      "visible": true,
+      "modulate": "#ffffff",
+      "opacity": 1.0,
+      "z_index": 0,
+      "children": []
+    }
+  ]
+}

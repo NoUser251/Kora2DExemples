@@ -1,0 +1,46 @@
+{
+  "name": "Inimigo4",
+  "x": 0.0,
+  "y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0,
+  "components": {
+    "Sprite": {
+      "shape": "rect",
+      "width": 84,
+      "height": 84,
+      "color": "#ffffff",
+      "image": "imagens/inimigo4.png",
+      "repeat": 0.0
+    },
+    "BoxCollider": {
+      "shape": "circle",
+      "width": 62,
+      "height": 62,
+      "trigger": true,
+      "one_way": false,
+      "layer": "",
+      "ignore": ""
+    },
+    "Rigidbody": {
+      "vx": 0.0,
+      "vy": 0.0,
+      "gravity": 0.0
+    },
+    "Script": {
+      "file": "scripts/inimigo.py"
+    },
+    "Squash": {
+      "amount": 0.22,
+      "when": "manual",
+      "every": 0.0
+    }
+  },
+  "visible": true,
+  "modulate": "#ffffff",
+  "opacity": 1.0,
+  "z_index": 0,
+  "groups": "inimigo",
+  "children": []
+}
